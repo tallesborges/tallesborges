@@ -7,6 +7,7 @@ Building a small family of macOS tools around one agent.
 
 - 🧠 [zdx](https://github.com/tallesborges/zdx): Agentic CLI. The core everything else calls
 - 🪟 [zmux](https://github.com/tallesborges/zmux): Keyboard-first terminal multiplexer
+- 📊 [zmon](https://github.com/tallesborges/zmon): Terminal system monitor: CPU, memory, disk, and processes
 - ⚡ [zbar](https://github.com/tallesborges/zbar): Menu-bar hotkeys for zdx
 - 🎙️ [zscribe](https://github.com/tallesborges/zscribe): Local meeting recorder and transcriber
 
